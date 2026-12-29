@@ -1,0 +1,50 @@
+body{
+    background-color: #c7be77;
+    font-size: 18px;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+h1{
+    color: #090861;
+}
+
+a {
+    color: #000000;
+}
+
+.libro{
+    background-color: rgb(132, 195, 196) ;
+    margin: 20px;
+    border: 1px solid #000000;
+    padding: 10px;
+    width:100px;
+}
+
+.libros-tarjetas {
+    justify-content: flex-start;
+    flex-direction: row;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.boton {
+    justify-content:center;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+@media (max-width: 600px){
+    .libros-tarjetas{
+        justify-content: center;
+        
+        
+    }
+    body{
+        background-color: aquamarine;
+    }
+    .libro{
+        margin: 10px;
+    }
+
+}
+

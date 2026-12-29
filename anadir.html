@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang = "es">
+    <head>
+        <title> Añadir libros </title>
+        <link rel="stylesheet" href="estilos.css">
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="Añadir libros es tu lugar para añadir libros,
+        para que puedas calificar y guardar todas tus emociones, experiencias y demás que te puede causar un buen libro">
+        <link rel="icon" href="BancoImagen/iconP.jpeg" type="image/jpeg">
+    </head>
+    <body>
+        <main>
+            <h1> Añadir libro </h1>
+            <form  method="post">
+            <fieldset>
+                <label for="titulo"> Titulo del libro:  </label>
+                <input type="text" name="titulo" id="titulo" placeholder=" Escribe el titulo del libro" required>
+                <br>
+                <label for="autor"> Autor del libro:  </label>
+                <input type="text" name="autor" id="autor" placeholder=" Escribe el autor del libro" required>
+                <br>
+                <label for="anio"> Año de publicación:  </label>
+                <input type="number" name="anio" id="anio" min="1000" max="2026" required>
+                <br>
+                <datalist id="lista-generos">
+                    <option value="Romance">
+                    <option value="Terror">
+                    <option value="Ficción">
+                    <option value="Misterio">
+                    <option value="Aventura">
+                </datalist>
+                <label for="generos"> Género del libro:  </label>
+                <input list="lista-generos" name="generos" type="text" id="generos" placeholder=" Escribe el género del libro" required>
+                <br>
+                <div class="boton">
+                    <input type="submit" value="Guardar libro" ">
+                </div>
+            </fieldset>
+            </form>
+        </main>
+            <a href="Indexx.html"> <p> volver atrás </p></a>
+    </body>
+</html>
